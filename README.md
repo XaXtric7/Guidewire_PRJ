@@ -8,31 +8,31 @@
 
 ## 📌 Overview
 
-**GigShield** is an AI-powered parametric insurance platform designed to protect gig workers—especially food delivery partners—from income loss caused by external disruptions like extreme weather, pollution, or local restrictions.
+**GigShield**, an AI-based parametric insurance service, helps gig workers, particularly food delivery drivers, protect their income against loss that occurs due to external events such as extreme weather conditions, air pollution, or regulatory restrictions.
 
-Unlike traditional insurance, GigShield uses **parametric triggers** to automatically detect disruption events and issue **instant payouts** without requiring manual claims.
+GigShield is different than traditional forms of insurance because they use **parametric triggers** to automatically detect when a disruption has happened and to **pay out instantly** without the need for a manual claim process.
 
 ---
 
 ## 🎯 Problem Statement
 
-Gig workers (e.g., delivery partners) face:
+Gig workers, such as delivery people, deal with:
 
 - 🌧️ Income loss due to weather disruptions
-- ⏱️ Time-sensitive work affected by external conditions
-- 📉 No financial safety net
-- 🚫 Complex and slow traditional insurance claims
+- ⏱️ Work that has strict time requirements and then the weather also affects that work
+- 📉 No safety net financially that they can rely on
+- 🚫 The process of getting a traditional insurance payout that is very complicated and that takes a long time to get paid
 
 ---
 
 ## 💡 Solution
 
-GigShield provides:
+GigShield can provide:
 
-- ⚡ Automated claim detection (no paperwork)
-- 🤖 AI-assisted risk profiling and fraud detection
-- 💸 Instant payouts (within 2 hours)
-- 📊 Weekly micro-insurance model aligned with gig income cycles
+- the whole claim process is automated, no paperwork, etc.
+- analyzes the risk of the gig worker and finds out who is a fraud
+- payout for lost gig income within two hours
+- Micro insurance paid weekly that aligns with gig income
 
 ---
 
@@ -40,11 +40,11 @@ GigShield provides:
 
 ### Food Delivery Partners (Zomato / Swiggy)
 
-**Why this segment?**
+**Why did we target this group – food delivery partner?:**
 
-- High exposure to environmental risks
-- Peak earnings coincide with high-risk periods
-- Real-time dependency on outdoor mobility
+- In general, food delivery partners are exposed to a lot of different environmental risks.
+- When there are peak earning hours for food delivery (when the conditions are most likely to cause disruptions to earning), food delivery partners are out working.
+- Therefore food delivery requires mobility outdoors – real-time.
 
 ---
 
@@ -52,28 +52,28 @@ GigShield provides:
 
 ### 🌧️ Scenario 1: Extreme Weather
 
-- **Persona:** Rajesh, 28, Mumbai
-- **Trigger:** Rainfall > 50mm in 3 hours (6–10 PM)
-- **Impact:** ₹800–1200 income loss
-- **Response:** Auto payout of 70% income
+- **Person:** Rajesh 28 Mumbai
+- **Trigger:** Rainfall exceeding 50 millimeters sustained for three hours during the 6-10pm hours
+- **Manner in which or amount of earnings they will lose:** Rajesh will lose between ₹800 to ₹1200.
+- **How he will respond to losing money (claims):** 70% automated payout will occur automatically at the time of claim.
 
 ---
 
 ### 🌫️ Scenario 2: Severe Air Pollution
 
-- **Persona:** Priya, 32, Delhi
-- **Trigger:** AQI > 400
-- **Impact:** 4–6 hours lost work
-- **Response:** Compensation per hour lost
+- **Person:** Priya 32 Delhi
+- **Trigger – Air Quality Index:** 400+
+- **Work lost:** Lost four to six hours of work due to poor air quality.
+- **Claims to receive:** Will receive hour amount claimed for lost time to work caused by poor air quality.
 
 ---
 
 ### 🚧 Scenario 3: Local Disruption
 
-- **Persona:** Amit, 25, Bangalore
-- **Trigger:** Area curfew / restriction
-- **Impact:** ₹1500 daily loss
-- **Response:** Location-based payout
+- **Person:** Amit 25 Bangalore
+- **Trigger:** Curfew or travel restrictions in his area.
+- **How many earnings will he lose:** ₹1500 daily
+- **How he will receive the claim:** Cash payout based on area in which events occur.
 
 ---
 
@@ -81,10 +81,10 @@ GigShield provides:
 
 ### 1️⃣ Onboarding Phase
 
-- Worker registration (platform, location, earnings)
-- AI-assisted risk profiling
-- Weekly premium calculation
-- Policy activation
+- Register worker (platform, location, earnings)
+- AI-driven risk assessment
+- Calculate weekly premium
+- Activate policy
 
 ---
 
@@ -193,11 +193,11 @@ Weekly Premium = (Weekly Earnings × Risk Score × Coverage %) / 52
 
 ## ⚠️ Payout Constraints (Sustainability)
 
-To ensure long-term viability:
+To maintain viability in long run, the following must hold true:
 
-- Max payout per event: ₹500–700
-- Max weekly payout: ₹1500
-- Target loss ratio: 60–70%
+- Maximum payout per event= ₹500-700.
+- Maximum weekly payout= ₹1500.
+- Target loss ratio= 60-70%
 
 ---
 
@@ -217,10 +217,10 @@ To ensure long-term viability:
 
 ### 1. Risk Profiling
 
-- AI-assisted analysis of:
-  - Weather history
-  - Location risk
-- Generates personalized premium insights
+- Evaluating by AI:
+  - Historical weather data
+  - Location specific risks
+- Provide custom premium estimates
 
 ---
 
@@ -228,35 +228,35 @@ To ensure long-term viability:
 
 Detects:
 
-- 📍 Location mismatch
-- 🔁 Duplicate claims
-- ⏰ Invalid timing
-- 📊 Abnormal patterns
+- 📍 Discrepancies in location
+- 🔁 Duplicate submissions
+- ⏰ Incorrect timeframes
+- 📊 Deviating patterns of behaviours
 
-**Decision Logic:**
+**Reasoning:**
 
-- Fraud score >80 → Reject
-- 50–80 → Manual review
-- <50 → Approve
-
----
-
-### 3. Role of AI (Refined)
-
-- Used for:
-  - Insights
-  - Anomaly detection
-- Core decisions remain **rule-based** for reliability
+- If the fraud risk score (≥80) = report as fraud.
+- If the fraud risk score (50 to 80) = manual verification.
+- If the fraud risk score (≤50) = approved.
 
 ---
 
-## 🧠 Smart Advisory Feature (Future Enhancement)
+### 3. AI Functionality (Enhanced)
 
-- Predicts upcoming risks
-- Suggests:
-  - Early work hours
-  - Zone switching
-  - Policy pause
+- Provide:
+  - Insight
+  - Identify anomalies
+- All key determinations will continue to be **rule-based** for dependability.
+
+---
+
+## 🧠 Intelligent Advisory Function (Future)
+
+- Predict future risks.
+- Recommend:
+  - Early start times.
+  - Change zones (customer works).
+  - Temporarily suspension of policies.
 
 ---
 
@@ -264,22 +264,22 @@ Detects:
 
 ### Web Application (PWA)
 
-**Why Web-first?**
+**Reasons for Web-first?**
 
-- No installation barrier
-- Faster deployment
-- Lower cost
-- Works on low-end devices
+- Installation not required.
+- Faster delivery.
+- Lower cost.
+- Suitable for lower-end devices.
 
-**Features:**
+**Principles:**
 
-- Offline access
-- Push notifications
-- Mobile responsiveness
+- Access off-line.
+- Employment of push notifications.
+- Mobile friendly.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 ### Frontend
 
@@ -324,27 +324,27 @@ Detects:
 
 ### ✅ Weeks 1–2 (Completed)
 
-- Workflow design
-- AI integration
-- Parametric triggers
-- Database schema
+- Workflow documentation.
+- AI installation/integration.
+- Parametric triggers.
+- Database design.
 
 ---
 
 ### 🚧 Weeks 3–4
 
-- React frontend
-- Dashboard
-- API integration
+- React front-end.
+- User dashboard.
+- API integration.
 
 ---
 
 ### 🔜 Weeks 5–6
 
-- Testing
-- Optimization
-- Documentation
-- Demo
+- Testing.
+- Optimization.
+- Documentation.
+- Demonstrate.
 
 ---
 
@@ -365,10 +365,11 @@ Detects:
 
 ## 📈 Unit Economics (Sample)
 
-- Users: 1000
-- Avg Premium: ₹100/week → ₹1,00,000
-- Expected Claims: ₹60,000
-- Profit: ₹40,000
+- Users = 1000
+- Average Premium = ₹100/week = ₹1,00,000
+- Anticipated Claims = ₹60,000
+
+* Profit = ₹40,000
 
 ---
 
@@ -386,63 +387,63 @@ Detects:
 
 ### Phase 1
 
-- 100% workflow automation
-- Dynamic pricing
-- 5+ trigger conditions
+- Workflow will be fully automated at 100%
+- Utilization of dynamic pricing
+- Five or more different trigger conditions will be available
 
 ---
 
 ### Post Launch
 
-- ⏱️ Claim time < 2 hrs
-- 🎯 Accuracy > 95%
-- 🧾 Onboarding < 5 min
+- Claims will be processed in less than 2 hours on average
+- Claim accuracy will be greater than 95%
+- Onboarding of new policyholders will take no longer than 5 minutes to complete
 
 ---
 
 ## ⚠️ Risks & Mitigation
 
-| Risk           | Mitigation                |
-| -------------- | ------------------------- |
-| API limits     | Caching + multiple APIs   |
-| False triggers | Validation layers         |
-| Fraud          | AI + rule checks          |
-| Low adoption   | Incentives                |
-| Data errors    | Multi-source verification |
+| Risk                 | Mitigation                                                                     |
+| -------------------- | ------------------------------------------------------------------------------ |
+| API limits           | Cache client responses and use multiple APIs                                   |
+| False-based triggers | Implement validation layers to avoid false triggers                            |
+| Fraud                | Artificial intelligence (AI) and rule checks will help to reduce fraud         |
+| Low adoption         | Provide user incentives to drive adoption                                      |
+| Data errors          | Use multiple sources for verification prior to loading data into the platform. |
 
 ---
 
 ## 🏛️ Regulatory Consideration
 
-- Will align with **IRDAI guidelines**
-- Potential sandbox or insurer partnership model
+- Will be compliant with IRDAI guidelines
+- May consider use of a regulatory sandbox or partnership with insurers in lieu of receiving licensing
 
 ---
 
 ## 🚀 Future Roadmap
 
-- Multi-platform integration (Zomato/Swiggy)
-- Expansion to:
+- Integrate into multi-platforms (Zomato/Swiggy)
+- Consider expansion into:
   - Ride-hailing drivers
   - Construction workers
-- Predictive analytics
-- Native mobile app
+- Use of Predictive Analytics
+- Development of mobile applications
 
 ---
 
 ## 📬 Next Steps
 
-1. Pilot with 50 users
-2. Financial validation
-3. Regulatory consultation
-4. Platform partnerships
+1. Pilot program with 50 initial users
+2. Validate Financials
+3. Consult with appropriate Regulatory Agencies
+4. Develop partnerships with potential platform partners
 
 ---
 
 ## 📌 Project Info
 
 **Project Name:** GigShield  
-**Type:** AI + FinTech + InsurTech  
+**Type of Project:** AI, FinTech and InsurTech  
 **Stage:** MVP Development
 
 ---
